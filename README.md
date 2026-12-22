@@ -1,2 +1,2 @@
 # buildnova
-This is projects for javascript 
+This is projects for git and github 
